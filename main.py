@@ -2,7 +2,7 @@ import os
 
 LINE = (
     "★☆☆☆☆ I, his sworn knight, died with 99 healing potions untouched — "
-    "he was 'saving them for a harder boss.' Sir, this boss just ate me."
+    "he was 'saving them for a harder boss.' Sir, this boss is digesting me."
 )
 
 
