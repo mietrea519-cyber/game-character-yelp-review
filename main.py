@@ -1,8 +1,8 @@
 import os
 
 LINE = (
-    "★☆☆☆☆ Fourteen deaths in the same spike pit, and he still sprints in "
-    "like the spikes owe him money. I am the one full of holes."
+    "★☆☆☆☆ I, his sworn knight, died with 99 healing potions untouched — "
+    "he was 'saving them for a harder boss.' Sir, this boss just ate me."
 )
 
 
